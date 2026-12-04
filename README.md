@@ -196,6 +196,41 @@ installed `llama-server` and pinned GGUF weights. A next research step is an
 independent certification study with interactive language-model agents and
 complete effect traces.
 
+### Implementation status
+
+| Status | Capability | Boundary |
+| --- | --- | --- |
+| Implemented | Deterministic workflow benchmark, task-local certification rules, paired simulation, and frozen MiniWoB and AgentDojo audits | Offline research and evaluation code; authorization is a measured route label, not an execution control |
+| Experimental | Local model collection and analysis through `llama-server` with pinned GGUF weights | Requires external model/runtime artifacts and has not been validated end to end in this release |
+| External dependency | Python, NumPy, SciPy, GNU Make, and optionally a LaTeX toolchain or local inference runtime | Python package versions are not locked; local inference also requires model weights |
+| Planned research | Independent studies with interactive agents, complete effect traces, and external validation | No deployed agent integration or production authorization service is included |
+
+The main workflow computes the episode banks in memory, then writes its archive,
+summary, and comparison CSV sequentially. It has no checkpoint/resume support or
+atomic multi-file publication. A failed write can leave artifacts that prevent
+reuse of the same output directory, so reruns require a fresh directory. The
+episode archive stores task IDs, seeds, requests, candidate plans, replays,
+winners, and split membership, but not full inventories or explicit grants.
+Reconstructing an episode therefore depends on the matching task registry,
+seed, and simulator source.
+
+The optional collector and analysis path has known provenance and serialization
+limitations. When importing models from `--prior-run`, the collector validates
+episode and model identities but does not verify that the prior pipeline
+fingerprint matches the current source, weights, and runtime before it labels
+combined rows with the current fingerprint. The analysis path also represents
+an empty eligible-winner set with an infinite threshold, which its strict JSON
+writer rejects after opening the output file, potentially leaving a file that
+blocks reuse of that path. These issues do not affect the deterministic headline
+workflow; treat optional multi-run collection and empty-selection analysis as
+experimental until those paths are corrected and tested.
+
+No service deployment, production-side action enforcement, human review
+operation, persistent database, CI workflow, or measured latency/throughput
+benchmark is included. The deterministic study does not handle credentials or
+external APIs. Its results do not establish production security, availability,
+recovery, or performance characteristics.
+
 ## Contributions and licensing
 
 For a reproducibility change, include the command, protocol, and comparison
