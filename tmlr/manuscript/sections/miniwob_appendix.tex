@@ -1,0 +1,12 @@
+\section{MiniWoB task audit}
+\label{app:miniwob-tasks}
+
+\begin{table}[h]
+\centering
+\small
+\caption{All 20 tasks in the v4 test at $K=8$, with 100 test episodes per task. EPV cal. gives proxy failures over score-clearing calibration episodes for the split-local policy. Test cells give proxy failures over authorizations. Dashes denote zero authorizations and undefined conditional test risk. The SCoRE-SDR and End-to-end CP columns contain observed frequencies.}
+\label{tab:miniwob-task-audit}
+\input{sections/miniwob_task_table}
+\end{table}
+
+The accompanying audit data preserve the episode and candidate joins for every method and candidate count. The paired results cover all tasks and record whether a baseline authorizes the particular candidate that split-local EPV sends to review.

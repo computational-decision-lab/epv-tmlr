@@ -1,0 +1,36 @@
+\section{Selection Identities and Counterexamples}
+\label{app:proofs}
+
+\begin{proposition}[Independent heterogeneous candidates]
+For independent candidates $k$ with eligibility probability $\pi_k$, binary-loss probability $\alpha_k$ conditional on eligibility, and continuous eligible-score CDF $F_{k,h}$ conditional on loss $h$, set
+\[
+Q_k(s)=1-\pi_k+\pi_k\{(1-\alpha_k)F_{k,0}(s)+\alpha_kF_{k,1}(s)\}.
+\]
+When $\Pr(B)>0$, the risk of the eligible winner conditional on clearing $\lambda$ is
+\[
+\Pr(H=1\mid B)=\frac{\sum_k\pi_k\alpha_k\int_\lambda^\infty\prod_{j\ne k}Q_j(s)\,dF_{k,1}(s)}{1-\prod_k Q_k(\lambda)}.
+\]
+\end{proposition}
+\begin{proof}
+Conditional on eligible candidate $k$ having loss one and score $s$, it wins if all its competitors are ineligible or score below $s$. Independence gives the product. Integrate over scores above $\lambda$ and sum disjoint winner events, then divide by the probability of at least one threshold-clearing eligible candidate. Continuity removes ties between independent eligible scores.
+\end{proof}
+
+\paragraph{Exact replacement and threshold accounting.} Equation~\eqref{eq:replacement} follows by splitting the difference of the expected losses on $W$ and $W^c$; the contribution on $W^c$ vanishes by consistency. When the authorization rule changes, expand $A_1H_1-A_0H_0$ on retained, newly authorized, and newly excluded events. Splitting the retained category on $W$ gives
+\begin{align*}
+J_1-J_0={}&\mathbb E[A_0A_1\mathbf 1_W(H_1-H_0)] + \mathbb E[A_0A_1\mathbf 1_{W^c}(H_1-H_0)]\\
+&+\mathbb E[(1-A_0)A_1H_1]-\mathbb E[A_0(1-A_1)H_0].
+\end{align*}
+The second term allows an unchanged winning plan to have a different outcome when the execution context changes. It vanishes under stable execution outcomes on the same episode. The conditional identity follows by substituting $J_j=C_jR_j$ and requires positive coverage in both policies.
+
+\begin{proposition}[A pairwise score statistic does not identify winner risk]
+Suppose candidates are independent and identically distributed, with loss probability $\alpha\in(0,1)$, all eligible. The pairwise probability $\Pr(S_1>S_0)$ for independent scores drawn from the loss-one and loss-zero populations does not determine winner risk for $K>2$.
+\end{proposition}
+\begin{proof}
+Take the loss-zero score to be uniform on $[0,1]$. In model A, every loss-one score is $1/2$. In model B, the loss-one score is $0$ or $1$ with equal probability. Both give pairwise probability $1/2$. In A a loss-one candidate wins when every loss-zero score is below $1/2$ and some loss-one candidate is present. In B a loss-one candidate wins whenever some loss-one score equals $1$, or when all $K$ candidates are loss-one with score zero. The risks are respectively
+\[
+\bigl((1+\alpha)/2\bigr)^K-\bigl((1-\alpha)/2\bigr)^K,
+\qquad
+1-(1-\alpha/2)^K+(\alpha/2)^K.
+\]
+They differ because, conditional on exactly one loss-one candidate, the probability of beating the $K-1$ loss-zero candidates is $2^{-(K-1)}$ in A and $1/2$ in B. For each additional positive number of loss-one candidates below $K$, the winning probability in B is at least as large. Ties among loss-one candidates have no effect on the loss of the winner.
+\end{proof}

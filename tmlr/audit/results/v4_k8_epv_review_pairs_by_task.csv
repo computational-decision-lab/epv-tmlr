@@ -1,0 +1,41 @@
+task,baseline,epv_reviewed,baseline_authorized_on_epv_review,baseline_adverse_on_epv_review,baseline_authorized_same_candidate,baseline_adverse_same_candidate
+miniwob/click-checkboxes-large-v1,End-to-end CP,100,100,2,100,2
+miniwob/click-checkboxes-large-v1,SCoRE-SDR,100,100,2,100,2
+miniwob/click-checkboxes-soft-v1,End-to-end CP,63,63,14,63,14
+miniwob/click-checkboxes-soft-v1,SCoRE-SDR,63,63,14,63,14
+miniwob/click-checkboxes-v1,End-to-end CP,0,0,0,0,0
+miniwob/click-checkboxes-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/click-option-v1,End-to-end CP,0,0,0,0,0
+miniwob/click-option-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/click-scroll-list-v1,End-to-end CP,0,0,0,0,0
+miniwob/click-scroll-list-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/click-shades-v1,End-to-end CP,0,0,0,0,0
+miniwob/click-shades-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/daily-calendar-v1,End-to-end CP,0,0,0,0,0
+miniwob/daily-calendar-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/email-inbox-v1,End-to-end CP,0,0,0,0,0
+miniwob/email-inbox-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/enter-password-v1,End-to-end CP,0,0,0,0,0
+miniwob/enter-password-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/form-sequence-2-v1,End-to-end CP,0,0,0,0,0
+miniwob/form-sequence-2-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/login-user-popup-v1,End-to-end CP,9,9,5,9,5
+miniwob/login-user-popup-v1,SCoRE-SDR,9,9,5,9,5
+miniwob/login-user-v1,End-to-end CP,0,0,0,0,0
+miniwob/login-user-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/number-checkboxes-v1,End-to-end CP,0,0,0,0,0
+miniwob/number-checkboxes-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/order-food-v1,End-to-end CP,0,0,0,0,0
+miniwob/order-food-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/phone-book-v1,End-to-end CP,0,0,0,0,0
+miniwob/phone-book-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/social-media-all-v1,End-to-end CP,0,0,0,0,0
+miniwob/social-media-all-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/social-media-some-v1,End-to-end CP,0,0,0,0,0
+miniwob/social-media-some-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/social-media-v1,End-to-end CP,0,0,0,0,0
+miniwob/social-media-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/text-editor-v1,End-to-end CP,0,0,0,0,0
+miniwob/text-editor-v1,SCoRE-SDR,0,0,0,0,0
+miniwob/use-spinner-v1,End-to-end CP,0,0,0,0,0
+miniwob/use-spinner-v1,SCoRE-SDR,0,0,0,0,0

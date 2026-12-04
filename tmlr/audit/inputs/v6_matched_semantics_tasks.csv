@@ -1,0 +1,61 @@
+method,task,threshold,calibration_authorized,calibration_adverse,certified,route
+Pooled threshold + task CP,miniwob/click-checkboxes-large-v1,0.9615936295479909,300,6,True,AUTHORIZE
+Pooled threshold + task CP,miniwob/click-checkboxes-soft-v1,0.9615936295479909,186,69,False,REVIEW
+Pooled threshold + task CP,miniwob/click-checkboxes-v1,0.9615936295479909,300,2,True,AUTHORIZE
+Pooled threshold + task CP,miniwob/click-option-v1,0.9615936295479909,299,0,True,AUTHORIZE
+Pooled threshold + task CP,miniwob/click-scroll-list-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/click-shades-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/daily-calendar-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/email-inbox-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/enter-password-v1,0.9615936295479909,300,0,True,AUTHORIZE
+Pooled threshold + task CP,miniwob/form-sequence-2-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/login-user-popup-v1,0.9615936295479909,20,8,False,REVIEW
+Pooled threshold + task CP,miniwob/login-user-v1,0.9615936295479909,282,0,True,AUTHORIZE
+Pooled threshold + task CP,miniwob/number-checkboxes-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/order-food-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/phone-book-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/social-media-all-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/social-media-some-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/social-media-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/text-editor-v1,0.9615936295479909,0,0,False,REVIEW
+Pooled threshold + task CP,miniwob/use-spinner-v1,0.9615936295479909,0,0,False,REVIEW
+Task thresholds + task CP,miniwob/click-checkboxes-large-v1,0.9493716690090162,300,6,True,AUTHORIZE
+Task thresholds + task CP,miniwob/click-checkboxes-soft-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/click-checkboxes-v1,0.958772620048458,300,2,True,AUTHORIZE
+Task thresholds + task CP,miniwob/click-option-v1,0.9438717317220761,300,0,True,AUTHORIZE
+Task thresholds + task CP,miniwob/click-scroll-list-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/click-shades-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/daily-calendar-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/email-inbox-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/enter-password-v1,0.9644664816632214,300,0,True,AUTHORIZE
+Task thresholds + task CP,miniwob/form-sequence-2-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/login-user-popup-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/login-user-v1,0.9363156884933471,300,0,True,AUTHORIZE
+Task thresholds + task CP,miniwob/number-checkboxes-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/order-food-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/phone-book-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/social-media-all-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/social-media-some-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/social-media-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/text-editor-v1,inf,0,0,False,ABSTAIN
+Task thresholds + task CP,miniwob/use-spinner-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/click-checkboxes-large-v1,0.9493716690090162,300,6,True,AUTHORIZE
+Task thresholds + Holm,miniwob/click-checkboxes-soft-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/click-checkboxes-v1,0.958772620048458,300,2,True,AUTHORIZE
+Task thresholds + Holm,miniwob/click-option-v1,0.9438717317220761,300,0,True,AUTHORIZE
+Task thresholds + Holm,miniwob/click-scroll-list-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/click-shades-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/daily-calendar-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/email-inbox-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/enter-password-v1,0.9644664816632214,300,0,True,AUTHORIZE
+Task thresholds + Holm,miniwob/form-sequence-2-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/login-user-popup-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/login-user-v1,0.9363156884933471,300,0,True,AUTHORIZE
+Task thresholds + Holm,miniwob/number-checkboxes-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/order-food-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/phone-book-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/social-media-all-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/social-media-some-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/social-media-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/text-editor-v1,inf,0,0,False,ABSTAIN
+Task thresholds + Holm,miniwob/use-spinner-v1,inf,0,0,False,ABSTAIN

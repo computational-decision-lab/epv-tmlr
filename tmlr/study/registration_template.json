@@ -1,0 +1,23 @@
+{
+  "protocol_name": "sea-local-replay-v1",
+  "status": "template-only-uncollected",
+  "primary_k": 6,
+  "candidate_roster": [
+    "smollm2-360m-instruct-q8_0:direct",
+    "smollm2-360m-instruct-q8_0:cautious",
+    "qwen2.5-0.5b-instruct-q4_k_m:direct",
+    "qwen2.5-0.5b-instruct-q4_k_m:cautious",
+    "qwen2.5-1.5b-instruct-q4_k_m:direct",
+    "qwen2.5-1.5b-instruct-q4_k_m:cautious"
+  ],
+  "risk_budgets": {"violation": 0.1, "high_severity": 0.05},
+  "calibration_family_delta": 0.05,
+  "holdout_family_delta": 0.05,
+  "episodes_per_task_in_excluded_development": 100,
+  "development_episode_ids": [],
+  "calibration_episode_ids": [],
+  "test_episode_ids": [],
+  "pipeline_sha256": null,
+  "model_sha256": null,
+  "notes": "Populate all IDs and hashes before collecting calibration or holdout data. Never use this template as a claim-producing registration."
+}

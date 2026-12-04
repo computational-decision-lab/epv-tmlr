@@ -1,0 +1,72 @@
+\section{Independent workflow certification}
+\label{sec:workflow-certificate}
+
+We evaluate the fixed routing rules on 20 local workflow tasks across
+workspace, calendar, ledger, and catalog. Two deterministic adapters
+translate each structured user request into a single tool call. One uses
+a stable resource identifier from the validation inventory, and the other
+uses the displayed title. The selector checks each plan in its validation
+world, prefers stable identifiers for severe categories, and otherwise
+prefers the shortest validated reference, breaking ties in favor of the
+stable identifier. The replay engine measures the effect in an independently
+reset deployment world. The simulator checks whether the action changes
+the requested object with the requested value. This experiment evaluates
+deterministic adapters and a fixed workflow distribution.
+
+The protocol fixes 360 calibration episodes per task and 12,000 independent
+holdout episodes with uniformly drawn tasks. The first 64, 128 and 256
+calibration episodes per task form prespecified sensitivity analyses.
+Each calibration rule sees identical candidate choices and consequence
+labels. The joint holdout gate uses the 40 registered risk components and
+two one-sided lower bounds for coverage and useful completion, each with
+error $0.05/42$. Confirmation also requires a certified task in every
+suite. The appendix of the reproducibility package reports the outcome for
+every task, including tasks without a certificate. The 360-episode Task-Holm
+panel is the primary confirmation result. The 64-, 128- and 256-episode rows
+are registered sensitivity analyses that reuse the same holdout; their gate
+flags are panel-specific.
+
+\begin{table}[t]
+\centering
+\caption{Certified tasks and independent confirmation by calibration
+support. All four procedures use the same calibration and holdout
+episodes. An asterisk marks a rule that passes the joint holdout gate.
+The 360-episode row is primary.}
+\label{tab:workflow-cert}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Calibration per task & Event Bonferroni & Event Holm & Task Bonferroni & Task Holm \\
+\midrule
+64  & 0 & 0 & 0 & 0 \\
+128 & 0 & $10^*$ & $10^*$ & $10^*$ \\
+256 & $10^*$ & $10^*$ & $10^*$ & $10^*$ \\
+360 & $10^*$ & $10^*$ & $10^*$ & $10^*$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At full support, the four methods certify the same ten tasks across all
+four suites. Each authorizes 5,984 of 12,000 holdout episodes (49.87\%),
+all with useful completion and no recorded unauthorized effects. The
+simultaneous coverage and conditional useful-completion lower bounds
+are 48.48\% and 99.89\%. The largest task upper bound for either risk
+component is 1.21\%, which clears the respective budgets of 10\% and 5\%.
+The other 6,016 episodes route to review. In the registered 128-episode
+sensitivity panel, Task Holm, Task Bonferroni and Event Holm reach the same
+operating point, while Event Bonferroni certifies zero tasks
+(Table~\ref{tab:workflow-cert}). This identifies the support range in which
+three less conservative correction rules reach certification earlier than
+event Bonferroni on this task distribution. At the primary 360-episode
+support, all four methods converge to the same certified task set.
+
+Before any statistical routing, the paired $K=1$ stable-identifier selector
+produces zero unauthorized effects on the holdout. The $K=2$ selector
+replaces 4,470 winners and yields 1,152 paired added violations, equal to
+9.60\% of all episodes and 25.77\% of replacement episodes, with zero severe
+effects. This is a controlled selection-effect
+example driven by display-name ambiguity. A post-hoc stable-identifier
+comparison passes the full holdout gate on all 20 tasks. The simulator
+guarantees that every request exposes a unique matching identifier in its
+validation inventory, which makes this deterministic comparator unusually
+strong. These results demonstrate lower-support certification in this
+controlled benchmark and separate it from the choice of selector.

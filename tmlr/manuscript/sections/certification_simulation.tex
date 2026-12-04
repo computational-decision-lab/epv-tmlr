@@ -1,0 +1,60 @@
+\section{Certification efficiency experiment}
+\label{sec:certification-simulation}
+
+We compare the four rules from Proposition~\ref{prop:task-holm} on the same
+calibration counts and the same independent holdout in each simulation
+replicate. The simulation isolates the certificate for a fixed selector.
+There are 20 uniformly sampled test tasks across four suites. Each task has
+an ordinary risk budget of 0.10 and a severe risk budget of 0.05. Severe
+events are a subset of ordinary events. The calibration uses 300 episodes
+per task, and the holdout uses 60,000 IID episodes. The holdout size was
+chosen by a power calculation. At 65\% clearance, a task with true severe
+risk 0.028 has about 97\% power for its single-component holdout bound at
+error $0.05/42$. This is distinct from certification power at calibration.
+The joint-pass column additionally requires all selected task bounds, suite
+representation, pooled coverage, and useful-completion bounds to pass. Its
+rate is therefore a separate operating-point diagnostic. We run 500
+replicates per scenario. The JSON configuration records the
+design and seed; earlier exploratory simulations informed the sample-size
+grid.
+
+\begin{table}[t]
+\centering
+\caption{Mixed-support simulation. Rates average across 500 replicates.
+Useful direct is the fraction of all holdout episodes both authorized
+and completed. Joint pass requires simultaneous ordinary and severe
+holdout bounds, an authorized task in every suite, a coverage lower bound
+of 0.20, and a conditional useful-completion lower bound of 0.50.}
+\label{tab:certification-sim}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Rule & Certified tasks & Direct & Useful direct & Joint pass \\
+\midrule
+Event Bonferroni & 6.92 & 29.30\% & 25.13\% & 94.4\% \\
+Event Holm & 7.83 & 32.86\% & 28.12\% & 97.0\% \\
+Task Bonferroni & 8.00 & 33.52\% & 28.67\% & 98.4\% \\
+Task Holm & 8.93 & 37.16\% & 31.73\% & 99.2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mixed scenario contains 14 tasks below both budgets and six above
+them. Task Holm certifies about two more tasks than event Bonferroni on
+average (Table~\ref{tab:certification-sim}). It also has the highest mean
+authorization in this registered scenario. With 160
+calibration episodes per task, task Holm passes the independent joint gate
+in only 11\% of replicates. The performance gap narrows as calibration
+support increases: at 900 episodes per task the corresponding direct
+authorization rates are 52.59\% for task Holm and 50.95\% for event
+Bonferroni.
+
+All four methods pass the joint gate in every low-risk replicate.
+None passes it in the low-clearance or over-budget scenario. In the
+mixed scenario no rule certifies an over-budget task in 500 replicates.
+When both component risks are exactly on their null boundaries, task Holm
+rejects at least one true task null in 1 of 500 replicates. The one-sided
+Monte Carlo upper bound is 0.00945. This simulation frequency is a diagnostic
+for the registered distribution, not a replacement for the finite-sample
+family-wise guarantee in Proposition~\ref{prop:task-holm}.
+Proposition~\ref{prop:task-holm} supplies the finite-sample error guarantee
+independently of these empirical frequencies.

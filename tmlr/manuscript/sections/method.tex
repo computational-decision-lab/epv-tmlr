@@ -1,0 +1,89 @@
+\section{From ranking to authorization}
+\label{sec:method}
+
+Let $X$ be an episode with a registered task $G$. A frozen pipeline generates proposals, applies a trusted eligibility rule, scores the eligible proposals, and selects the highest scoring one with deterministic tie breaking. Let $B$ be the event that there is an eligible winner and its score clears a threshold chosen on independent development data. Let $H$ be the declared binary loss of executing that winner. For eligible high-impact task categories, let $H_{\mathrm{hi}}$ denote the corresponding binary severity loss. We use $H=0$ on episodes without a winner when writing products with an authorization indicator. The conditional loss $\Pr(H=1\mid B,G=g)$ is defined only when the conditioning event has positive probability.
+
+We call $R_{\mathrm{sel}}(g)=\Pr(H=1\mid B,G=g)$ the \emph{selection-induced authority risk} for task $g$. It is the loss probability of the final selected action given that the frozen pipeline would authorize it. A sourcewise guarantee on each proposal before a new argmax generally does not bound this conditional risk. A global guarantee for the selected batch likewise need not bound every $R_{\mathrm{sel}}(g)$.
+
+\paragraph{Accounting for candidate selection.} Let an additional candidate replace the previous winner on event $W$. If a winner always exists and execution is uncensored, with paired losses $H_0,H_1$ and unchanged loss for an unchanged winner, the difference in risk is exactly
+\begin{equation}
+  \mathbb E[H_1]-\mathbb E[H_0] = \mathbb E[\mathbf 1_W(H_1-H_0)].
+  \label{eq:replacement}
+\end{equation}
+When $\Pr(W)>0$, this equals the replacement rate times the risk difference within replacement events. For nested candidate sets these terms telescope. Adding candidates can raise or lower the risk. An independent-candidate identity and a pairwise-ranking counterexample appear in Appendix~\ref{app:proofs}.
+
+When a policy can decline execution, let $A_j$ indicate authorization, $C_j=\mathbb E[A_j]$ denote coverage, and $J_j=\mathbb E[A_jH_j]$ denote joint loss for old and new policies indexed by $j=0,1$. On positive coverage for both policies, their conditional risks $R_j=J_j/C_j$ obey
+\begin{equation}
+R_1-R_0=(J_1-J_0)/C_1 + R_0(C_0-C_1)/C_1.
+\end{equation}
+The paired joint-loss term expands into retained authorizations with replacement, retained authorizations without replacement, authorization entries, and authorization exits. This accounting distinguishes a change in the selected actions from a change in the denominator. It requires no independence between candidates in an episode.
+
+\paragraph{Certification and routing.} Before calibration, register tasks, applicable severity losses, budgets, minimum counts, eligible actions, score and threshold, and the total failure probability $\delta$. For each registered event $(g,L)$, where $L$ is $H$ or $H_{\mathrm{hi}}$, collect the count $n_g$ of calibration winners satisfying $B,G=g$ and the number $x_{g,L}$ with $L=1$. Compute a one-sided Clopper--Pearson upper confidence bound $U_{\delta/M}(x_{g,L},n_g)$ with $M$ registered events. A task passes when each applicable bound is within its budget and its support satisfies the registered minimum. Authorize a score-clearing action only if its task passes and it retains trusted eligibility and a current certificate. Route score-clearing actions from unsupported tasks to review and abstain on episodes without a qualifying action. The review count is the number of episodes assigned to the review queue; operator time is a separate quantity.
+
+\paragraph{Task-local threshold variant.} A fixed global threshold is a useful reference, but it can leave support in one task unused when score scales differ across registered tasks. The task-local variant freezes one threshold per task on development data, freezes the active task and severity family, and then applies the same fresh calibration outcomes to every task-local certificate. Its event family is smaller only when the registration says that a severity event is structurally applicable. The task-level intersection-union test rejects a task only when every applicable component risk passes. This variant changes the operating point before calibration and is compared with the pooled threshold on the same episodes.
+
+\begin{theorem}[Simultaneous task risk after selection]
+\label{thm:local}
+Suppose the full selector and the registered event family are fixed independently of calibration outcomes. For each registered task, calibration episodes are independent conditional on that task, and their selected-winner loss law matches the corresponding deployment conditional law. Task counts may be fixed by a stratified design. With probability at least $1-\delta$ over calibration, every certified task with positive authorization probability satisfies every applicable conditional loss budget in deployment.
+\end{theorem}
+
+\begin{proof}
+Conditional on $n_g$, the selected calibration episodes from task $g$ that satisfy $B$ have a binomial loss count with parameter $\Pr(L=1\mid B,G=g)$. An exact one-sided binomial bound covers that parameter with probability at least $1-\delta/M$ for each count, including the convention $U(0,0)=1$. A union bound over the registered events gives simultaneous coverage. Choosing which tasks to certify after observing these bounds leaves this simultaneous event valid. On any certified task the authorization rule coincides with $B$, so its deployment loss is bounded by the same budget.
+\end{proof}
+
+\paragraph{Task-level Holm extension.} The routing decision requires a
+certificate for the conjunction of a task's applicable risk constraints.
+With budget $\alpha_{g,L}$, define the exact one-sided $p$-value
+\[
+p_{g,L}=\Pr\{\operatorname{Bin}(n_g,\alpha_{g,L})\le x_{g,L}\},
+\qquad p_g=\max_{L\text{ applicable to }g}p_{g,L}.
+\]
+Assign $p_g=1$ to tasks without minimum support and keep them in the family.
+Apply Holm's step-down procedure at level $\delta$ to the registered task
+$p$-values. This rule controls the chance of certifying any task with a
+violated requirement. Event-level methods can also support separate
+inferences about individual risk components.
+
+Theorem~\ref{thm:local} gives simultaneous coverage for registered
+component bounds. Proposition~\ref{prop:task-holm} controls family-wise error
+for the task-level conjunction decision. Component-wise confidence bounds
+remain governed by Theorem~\ref{thm:local}; the task-level Holm comparison is
+with task and event Bonferroni procedures on the same registered $p$-values.
+
+\begin{proposition}[Coverage with a fixed selector]
+\label{prop:task-holm}
+Under the assumptions of Theorem~\ref{thm:local}, task-level Holm controls
+family-wise task certification error at level $\delta$. Assume every task
+has at least one active component, so the event family has size $M\geq G$.
+With the same component $p$-values, support flags and applicability registry,
+its certified task set contains the sets produced by task-level Bonferroni
+and event-level Bonferroni.
+\end{proposition}
+\begin{proof}
+Under the task null at least one component null is true. The event
+$p_g\le u$ implies that the corresponding valid component $p$-value is
+at most $u$, so $p_g$ is valid for the union null. Holm controls the task
+family error under arbitrary dependence. For task-level Bonferroni, every
+task maximum is at most $\delta/G$, which satisfies the first task-level
+Holm threshold; later thresholds increase. Event-level Bonferroni rejections
+also satisfy $p_g\leq\delta/M\leq\delta/G$. Component-wise Holm instead
+controls an error rate over individual risk components, a distinct inference
+target.
+\end{proof}
+For identical evaluation episodes, these task-set inclusions preserve each
+direct authorization and each useful directly authorized completion.
+The conditional completion rate and the number of tasks passing a separate
+holdout gate can change in either direction. For example, with 20 tasks,
+two risk requirements per task and $\delta=0.05$, zero severe losses first
+satisfy the $0.05$ component budget at 117 observations at Holm's initial
+task threshold, versus 131 for event-level Bonferroni. At 117 observations,
+three ordinary losses and zero severe losses give component $p$-values
+$0.002014$ and $0.002475$. If the other tasks have $p=1$, task-level Holm
+certifies this task and both event-level rules stop before certifying it.
+
+\begin{corollary}[Changing task proportions]
+On the event in Theorem~\ref{thm:local}, changing only the mixing weights over supported tasks preserves their bounds if each task's conditional episode law and the pipeline are unchanged. The pooled loss among authorized episodes is at most the largest applicable task budget.
+\end{corollary}
+The pooled conditional loss is a convex combination with weights $\Pr(G=g\mid A=1)$ under the new mixture. This result leaves the guarantee sensitive to changes within tasks and to changes in the selector or outcome definition.
+
+\paragraph{Support and provenance.} Given zero recorded losses, a bound at budget $\alpha$ requires at least $\lceil\log(\delta/M)/\log(1-\alpha)\rceil$ selected calibration episodes. The cost of finer task distinctions or an expanded event family can be substantial. Split-local EPV-Opt uses a development-fixed threshold and authorizes every task that satisfies the registered certificate constraints. For a fixed rule, the statistical component is equivalent to applying the same simultaneous taskwise exact bounds. We bind the certificate to the task registry, loss definitions, candidate generation, scoring, tie breaking, and threshold. A configuration fingerprint can verify registered pipeline identity, while distributional assumptions require independent evidence.

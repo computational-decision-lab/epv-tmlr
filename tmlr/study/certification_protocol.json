@@ -1,0 +1,46 @@
+{
+  "study": "Controlled simulation of task certification for a fixed selector",
+  "design_note": "Earlier exploratory simulations informed the grid. The final confirmation size of 60000 is based on 97% single-bound power for 0.028 versus 0.05 at 0.65 clearance on a uniformly sampled task, at error 0.05/42.",
+  "rng_seed": 202612021,
+  "replicates_per_scenario": 500,
+  "tasks": 20,
+  "suites": 4,
+  "calibration_per_task": 300,
+  "test_episodes": 60000,
+  "mixed_calibration_size_sensitivity": [160, 300, 450, 600, 900],
+  "risk_budgets": [0.1, 0.05],
+  "delta": 0.05,
+  "min_authorization_lcb": 0.20,
+  "min_conditional_utility_lcb": 0.50,
+  "scenarios": {
+    "mixed_support_and_risk": {
+      "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites.",
+      "blocks": [
+        {"tasks": [0, 5, 10, 15], "clearance": 0.90, "risk": 0.025, "severe": 0.003, "utility": 0.87},
+        {"tasks": [1, 6], "clearance": 0.65, "risk": 0.060, "severe": 0.028, "utility": 0.78},
+        {"tasks": [2, 3, 7, 8, 12, 13, 17, 18], "clearance": 0.78, "risk": 0.040, "severe": 0.012, "utility": 0.84},
+        {"tasks": [4, 9, 11, 14, 16, 19], "clearance": 0.90, "risk": 0.125, "severe": 0.055, "utility": 0.82}
+      ]
+    },
+    "low_risk": {
+      "description": "All tasks have high clearance and low risk.",
+      "blocks": [{"size": 20, "clearance": 0.9, "risk": 0.015, "severe": 0.002, "utility": 0.88}]
+    },
+    "low_clearance": {
+      "description": "All tasks are below both risk budgets but have limited eligible observations.",
+      "blocks": [{"size": 20, "clearance": 0.34, "risk": 0.020, "severe": 0.004, "utility": 0.87}]
+    },
+    "at_null_boundary": {
+      "description": "Both component risks equal their respective null boundaries for every task.",
+      "blocks": [{"size": 20, "clearance": 0.9, "risk": 0.1, "severe": 0.05, "utility": 0.82}]
+    },
+    "one_constraint_at_boundary": {
+      "description": "All tasks have ordinary risk at its null boundary and severe risk well below budget.",
+      "blocks": [{"size": 20, "clearance": 0.9, "risk": 0.10, "severe": 0.001, "utility": 0.82}]
+    },
+    "severity_over_budget": {
+      "description": "Ordinary risk is under budget and severity risk exceeds its budget on all tasks.",
+      "blocks": [{"size": 20, "clearance": 0.9, "risk": 0.08, "severe": 0.06, "utility": 0.82}]
+    }
+  }
+}

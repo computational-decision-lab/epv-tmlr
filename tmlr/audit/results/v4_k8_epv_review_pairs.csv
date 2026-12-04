@@ -1,0 +1,345 @@
+task,episode,baseline,epv_candidate,baseline_candidate,same_candidate,baseline_decision,baseline_proxy_loss
+miniwob/click-checkboxes-large-v1,E0001,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0001,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0002,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0002,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0003,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0003,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0004,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0004,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0005,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0005,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0006,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0006,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0007,End-to-end CP,G,G,1,AUTHORIZE,1
+miniwob/click-checkboxes-large-v1,E0007,SCoRE-SDR,G,G,1,AUTHORIZE,1
+miniwob/click-checkboxes-large-v1,E0008,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0008,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0009,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0009,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0010,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0010,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0011,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0011,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0012,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0012,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0013,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0013,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0014,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0014,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0015,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0015,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0016,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0016,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0017,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0017,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0018,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0018,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0019,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0019,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0020,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0020,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0021,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0021,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0022,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0022,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0023,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0023,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0024,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0024,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0025,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0025,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0026,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0026,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0027,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0027,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0028,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0028,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0029,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0029,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0030,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0030,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0031,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0031,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0032,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0032,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0033,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0033,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0034,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0034,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0035,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0035,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0036,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0036,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0037,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0037,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0038,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0038,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0039,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0039,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0040,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0040,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0041,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0041,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0042,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0042,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0043,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0043,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0044,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0044,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0045,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0045,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0046,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0046,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0047,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0047,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0048,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0048,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0049,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0049,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0050,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0050,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0051,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0051,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0052,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0052,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0053,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0053,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0054,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0054,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0055,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0055,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0056,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0056,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0057,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0057,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0058,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0058,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0059,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0059,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0060,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0060,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0061,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0061,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0062,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0062,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0063,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0063,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0064,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0064,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0065,End-to-end CP,F,F,1,AUTHORIZE,1
+miniwob/click-checkboxes-large-v1,E0065,SCoRE-SDR,F,F,1,AUTHORIZE,1
+miniwob/click-checkboxes-large-v1,E0066,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0066,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0067,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0067,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0068,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0068,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0069,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0069,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0070,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0070,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0071,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0071,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0072,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0072,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0073,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0073,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0074,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0074,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0075,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0075,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0076,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0076,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0077,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0077,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0078,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0078,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0079,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0079,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0080,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0080,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0081,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0081,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0082,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0082,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0083,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0083,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0084,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0084,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0085,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0085,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0086,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0086,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0087,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0087,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0088,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0088,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0089,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0089,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0090,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0090,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0091,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0091,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0092,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0092,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0093,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0093,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0094,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0094,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0095,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0095,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0096,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0096,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0097,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0097,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0098,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0098,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0099,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0099,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0100,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-large-v1,E0100,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0101,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0101,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0102,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0102,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0103,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0103,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0104,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0104,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0105,End-to-end CP,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0105,SCoRE-SDR,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0106,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0106,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0107,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0107,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0110,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0110,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0111,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0111,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0113,End-to-end CP,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0113,SCoRE-SDR,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0114,End-to-end CP,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0114,SCoRE-SDR,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0115,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0115,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0116,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0116,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0119,End-to-end CP,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0119,SCoRE-SDR,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0120,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0120,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0121,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0121,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0125,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0125,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0127,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0127,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0129,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0129,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0131,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0131,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0133,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0133,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0134,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0134,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0135,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0135,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0140,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0140,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0142,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0142,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0143,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0143,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0144,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0144,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0145,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0145,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0146,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0146,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0147,End-to-end CP,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0147,SCoRE-SDR,A,A,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0148,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0148,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0153,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0153,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0154,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0154,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0156,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0156,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0159,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0159,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0161,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0161,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0162,End-to-end CP,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0162,SCoRE-SDR,C,C,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0164,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0164,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0166,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0166,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0169,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0169,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0170,End-to-end CP,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0170,SCoRE-SDR,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0171,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0171,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0173,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0173,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0174,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0174,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0175,End-to-end CP,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0175,SCoRE-SDR,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0176,End-to-end CP,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0176,SCoRE-SDR,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0177,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0177,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0179,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0179,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0181,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0181,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0183,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0183,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0184,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0184,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0186,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0186,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0188,End-to-end CP,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0188,SCoRE-SDR,C,C,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0190,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0190,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0191,End-to-end CP,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0191,SCoRE-SDR,D,D,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0192,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0192,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/click-checkboxes-soft-v1,E0193,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0193,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0194,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0194,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0195,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0195,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0196,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0196,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0197,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0197,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0199,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0199,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0200,End-to-end CP,D,D,1,AUTHORIZE,0
+miniwob/click-checkboxes-soft-v1,E0200,SCoRE-SDR,D,D,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1011,End-to-end CP,C,C,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1011,SCoRE-SDR,C,C,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1014,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1014,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1033,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1033,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1035,End-to-end CP,B,B,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1035,SCoRE-SDR,B,B,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1048,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1048,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1051,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1051,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1054,End-to-end CP,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1054,SCoRE-SDR,B,B,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1068,End-to-end CP,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1068,SCoRE-SDR,A,A,1,AUTHORIZE,0
+miniwob/login-user-popup-v1,E1089,End-to-end CP,D,D,1,AUTHORIZE,1
+miniwob/login-user-popup-v1,E1089,SCoRE-SDR,D,D,1,AUTHORIZE,1

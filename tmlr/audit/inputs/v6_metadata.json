@@ -1,0 +1,22 @@
+{
+  "audit_protocol_sha256": "5ed7f0765a335c8cc7662327270ad0512dbb31c53da3b2666182cf11446763f4",
+  "episodes_per_split": {
+    "calibration": 6000,
+    "test": 2000
+  },
+  "fresh_confirmatory_claim": false,
+  "outputs": {
+    "candidate_order_runs.csv": "10fa6a2d055b10de85b8a27c9b762d63eb1bf0fdbf96d3d95fa20dc9ea84a048",
+    "candidate_order_summary.csv": "31e33690e1db175445b2e34396cb0a1c8bfa36547e49871960ae21a0bcac8831",
+    "factor_ablation.csv": "7817a12dba79480e4b1e9ca7cbee49e36d86895208251777dbd0c00779344745",
+    "matched_semantics.csv": "a3445714bf8274db1c3f23b0ca91f60b4f220b49ab39c2505d726c080712fe19",
+    "matched_semantics_tasks.csv": "9d4ea4e720a963461c1fae19a756ee616d8772dc7d996731d4ec8a0891538ee2",
+    "thresholded_replacement_runs.csv": "906ddd0239ba425326aecf00c0e2cb46f82435309f35521d018712b3782f7632",
+    "thresholded_replacement_summary.csv": "d381813bcc3221735335dfa5c05fb5a1aabb9615d64a42e4ae636956fa8aabcf"
+  },
+  "permutations": 64,
+  "post_outcome_diagnostic": true,
+  "score_model_sha256": "add43471ff9e295670baf5bad70380f0f05191e52d3f1637c957b0c4deb2c30d",
+  "source_candidates_sha256": "bce87c13570c935cee65d69328475bfb910ced8ae46815746c16a49890acd3b3",
+  "source_protocol_sha256": "bf4e574e0c63d120fc6a9f46f421604bf50ecc36894a3160c5616e5003d7b9f7"
+}

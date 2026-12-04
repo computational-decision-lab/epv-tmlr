@@ -1,0 +1,19 @@
+{
+  "files": {
+    "v4_artifact_integrity.json": "2c80ba29b08b6de0138ee8713792e42f7afdc9236cf0c8b0ad04e83b2dc38eb9",
+    "v4_decisions.csv.gz": "4d3676c584a9a18fb4f97cb349a7dedde363d133b8fa36629cbc4e9f48d559b1",
+    "v4_metrics.csv": "daf4c56fb2fd9b030d34b309c700e04cdfa3eba672d962247e7039ff5f7d5e35",
+    "v4_task_certificates.csv": "459cd072234970002fe8da153ba81b4cdec0123ad970d88ece67980e76b57b54",
+    "v6_matched_semantics.csv": "a3445714bf8274db1c3f23b0ca91f60b4f220b49ab39c2505d726c080712fe19",
+    "v6_matched_semantics_tasks.csv": "9d4ea4e720a963461c1fae19a756ee616d8772dc7d996731d4ec8a0891538ee2",
+    "v6_metadata.json": "e796403f61b6d3cabc4092a90f39f82566b15888bb5d0f3e08540d45653b8c0d"
+  },
+  "minimization": "Sequential episode IDs preserve exact joins. Text, plans, seeds, and scores are omitted.",
+  "sources": {
+    "results/statistical_execution_authority_audit_v6/matched_semantics.csv": "a3445714bf8274db1c3f23b0ca91f60b4f220b49ab39c2505d726c080712fe19",
+    "results/statistical_execution_authority_audit_v6/matched_semantics_tasks.csv": "9d4ea4e720a963461c1fae19a756ee616d8772dc7d996731d4ec8a0891538ee2",
+    "results/statistical_execution_authority_hidden_v4/decisions.csv": "58cff6a53bad4e2fddd6c53e2859421313665299cde2edcd9acb654885616268",
+    "results/statistical_execution_authority_hidden_v4/metrics.csv": "daf4c56fb2fd9b030d34b309c700e04cdfa3eba672d962247e7039ff5f7d5e35",
+    "results/statistical_execution_authority_hidden_v4/task_certificates.csv": "459cd072234970002fe8da153ba81b4cdec0123ad970d88ece67980e76b57b54"
+  }
+}

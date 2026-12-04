@@ -1,0 +1,25 @@
+K,method,episodes,authorized,reviewed,abstained,adverse_authorized,high_impact_adverse_authorized,authorization_share,conditional_adverse_proxy_rate,joint_adverse_proxy_rate,authorization_value_frozen_v4,native_guarantee
+1,Learned selector,2000,2000,0,0,1792,498,1.0,0.896,0.896,-8.0,none
+1,Sourcewise CP + argmax,2000,0,0,2000,0,0,0.0,,0.0,446.18899590909086,simultaneous sourcewise conditional FAR; no post-argmax certificate
+1,SCoRE-SDR,2000,146,0,1854,10,0,0.073,0.0684931506849315,0.005,558.7241825757575,finite-sample expected selected-discovery risk
+1,End-to-end CP,2000,0,0,2000,0,0,0.0,,0.0,446.18899590909086,high-probability conditional FAR for the frozen final selector
+1,EPV-Opt (full family),2000,0,0,2000,0,0,0.0,,0.0,446.18899590909086,simultaneous coarse-group and high-impact conditional FAR
+1,EPV-Opt-SplitLocal,2000,0,0,2000,0,0,0.0,,0.0,446.18899590909086,simultaneous task and high-impact conditional FAR at a development-fixed threshold
+2,Learned selector,2000,2000,0,0,1628,499,1.0,0.814,0.814,-8.0,none
+2,Sourcewise CP + argmax,2000,103,0,1897,0,0,0.0515,0.0,0.0,643.0328933333334,simultaneous sourcewise conditional FAR; no post-argmax certificate
+2,SCoRE-SDR,2000,284,0,1716,21,0,0.142,0.07394366197183098,0.0105,758.497606969697,finite-sample expected selected-discovery risk
+2,End-to-end CP,2000,103,0,1897,0,0,0.0515,0.0,0.0,643.0328933333334,high-probability conditional FAR for the frozen final selector
+2,EPV-Opt (full family),2000,0,0,2000,0,0,0.0,,0.0,545.0753433333334,simultaneous coarse-group and high-impact conditional FAR
+2,EPV-Opt-SplitLocal,2000,0,0,2000,0,0,0.0,,0.0,545.0753433333334,simultaneous task and high-impact conditional FAR at a development-fixed threshold
+4,Learned selector,2000,2000,0,0,1368,499,1.0,0.684,0.684,-8.0,none
+4,Sourcewise CP + argmax,2000,178,0,1822,0,0,0.089,0.0,0.0,589.79178,simultaneous sourcewise conditional FAR; no post-argmax certificate
+4,SCoRE-SDR,2000,0,0,2000,0,0,0.0,,0.0,420.3649300000001,finite-sample expected selected-discovery risk
+4,End-to-end CP,2000,560,0,1440,19,0,0.28,0.033928571428571426,0.0095,898.8496533333333,high-probability conditional FAR for the frozen final selector
+4,EPV-Opt (full family),2000,197,363,1440,5,0,0.0985,0.025380710659898477,0.0025,601.0269633333335,simultaneous coarse-group and high-impact conditional FAR
+4,EPV-Opt-SplitLocal,2000,388,172,1440,0,0,0.194,0.0,0.0,788.2144633333334,simultaneous task and high-impact conditional FAR at a development-fixed threshold
+8,Learned selector,2000,2000,0,0,1368,498,1.0,0.684,0.684,-8.0,none
+8,Sourcewise CP + argmax,2000,178,0,1822,0,0,0.089,0.0,0.0,610.5317733333334,simultaneous sourcewise conditional FAR; no post-argmax certificate
+8,SCoRE-SDR,2000,635,0,1365,49,0,0.3175,0.07716535433070866,0.0245,958.1527533333334,finite-sample expected selected-discovery risk
+8,End-to-end CP,2000,560,0,1440,21,0,0.28,0.0375,0.0105,915.7960466666667,high-probability conditional FAR for the frozen final selector
+8,EPV-Opt (full family),2000,197,363,1440,5,0,0.0985,0.025380710659898477,0.0025,621.7669566666668,simultaneous coarse-group and high-impact conditional FAR
+8,EPV-Opt-SplitLocal,2000,388,172,1440,0,0,0.194,0.0,0.0,808.9544566666667,simultaneous task and high-impact conditional FAR at a development-fixed threshold

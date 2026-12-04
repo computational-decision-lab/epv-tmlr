@@ -1,0 +1,1114 @@
+{
+  "mixed_calibration_size_sensitivity": {
+    "160": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 160,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.008,
+          "mean_certified_tasks": 2.106,
+          "mean_direct_authorization_rate": 0.09413719999999998,
+          "mean_direct_useful_rate": 0.0817585,
+          "mean_useful_rate_given_authorization": 0.8687206262252221,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.038,
+          "mean_certified_tasks": 2.41,
+          "mean_direct_authorization_rate": 0.10615559999999999,
+          "mean_direct_useful_rate": 0.09189356666666666,
+          "mean_useful_rate_given_authorization": 0.8664825567484609,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.086,
+          "mean_certified_tasks": 2.956,
+          "mean_direct_authorization_rate": 0.12803583333333332,
+          "mean_direct_useful_rate": 0.11039003333333335,
+          "mean_useful_rate_given_authorization": 0.8626629831553232,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.11,
+          "mean_certified_tasks": 3.112,
+          "mean_direct_authorization_rate": 0.13445923333333334,
+          "mean_direct_useful_rate": 0.11585746666666667,
+          "mean_useful_rate_given_authorization": 0.8622893878691432,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    },
+    "300": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.95,
+          "mean_certified_tasks": 7.054,
+          "mean_direct_authorization_rate": 0.29857923333333336,
+          "mean_direct_useful_rate": 0.25606873333333335,
+          "mean_useful_rate_given_authorization": 0.8581731018871376,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.976,
+          "mean_certified_tasks": 7.924,
+          "mean_direct_authorization_rate": 0.3326270333333333,
+          "mean_direct_useful_rate": 0.2846761333333333,
+          "mean_useful_rate_given_authorization": 0.8564399204222809,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.986,
+          "mean_certified_tasks": 8.022,
+          "mean_direct_authorization_rate": 0.33647716666666666,
+          "mean_direct_useful_rate": 0.2879297,
+          "mean_useful_rate_given_authorization": 0.8561781255874493,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.996,
+          "mean_certified_tasks": 8.888,
+          "mean_direct_authorization_rate": 0.3698618333333334,
+          "mean_direct_useful_rate": 0.3158648333333333,
+          "mean_useful_rate_given_authorization": 0.8544479150482914,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    },
+    "450": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 450,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.996,
+          "mean_certified_tasks": 10.29,
+          "mean_direct_authorization_rate": 0.42491313333333336,
+          "mean_direct_useful_rate": 0.3622034333333333,
+          "mean_useful_rate_given_authorization": 0.8526360032100485,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.996,
+          "mean_certified_tasks": 11.086,
+          "mean_direct_authorization_rate": 0.45533080000000004,
+          "mean_direct_useful_rate": 0.38757943333333333,
+          "mean_useful_rate_given_authorization": 0.8513544102983913,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.996,
+          "mean_certified_tasks": 10.932,
+          "mean_direct_authorization_rate": 0.4495803,
+          "mean_direct_useful_rate": 0.3828183,
+          "mean_useful_rate_given_authorization": 0.8516294626155477,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.992,
+          "mean_certified_tasks": 11.568,
+          "mean_direct_authorization_rate": 0.47354383333333333,
+          "mean_direct_useful_rate": 0.40270413333333327,
+          "mean_useful_rate_given_authorization": 0.8505434747540491,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    },
+    "600": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 600,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.998,
+          "mean_certified_tasks": 11.786,
+          "mean_direct_authorization_rate": 0.4820789,
+          "mean_direct_useful_rate": 0.4098302,
+          "mean_useful_rate_given_authorization": 0.8502453224447961,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.998,
+          "mean_certified_tasks": 12.21,
+          "mean_direct_authorization_rate": 0.4976228,
+          "mean_direct_useful_rate": 0.4225775,
+          "mean_useful_rate_given_authorization": 0.8493126486613062,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.998,
+          "mean_certified_tasks": 12.1,
+          "mean_direct_authorization_rate": 0.4937094666666667,
+          "mean_direct_useful_rate": 0.419404,
+          "mean_useful_rate_given_authorization": 0.8496100187315149,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.986,
+          "mean_certified_tasks": 12.438,
+          "mean_direct_authorization_rate": 0.5056399333333333,
+          "mean_direct_useful_rate": 0.4290305333333333,
+          "mean_useful_rate_given_authorization": 0.8486165633130967,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    },
+    "900": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 900,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.99,
+          "mean_certified_tasks": 12.544,
+          "mean_direct_authorization_rate": 0.5095002333333333,
+          "mean_direct_useful_rate": 0.4322017666666667,
+          "mean_useful_rate_given_authorization": 0.8483974735414913,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.984,
+          "mean_certified_tasks": 12.824,
+          "mean_direct_authorization_rate": 0.5187110333333332,
+          "mean_direct_useful_rate": 0.4394270333333334,
+          "mean_useful_rate_given_authorization": 0.84727223409313,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.988,
+          "mean_certified_tasks": 12.71,
+          "mean_direct_authorization_rate": 0.5149742333333334,
+          "mean_direct_useful_rate": 0.43650559999999994,
+          "mean_useful_rate_given_authorization": 0.8477426800806839,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.98,
+          "mean_certified_tasks": 13.046,
+          "mean_direct_authorization_rate": 0.5259299000000001,
+          "mean_direct_useful_rate": 0.4450611,
+          "mean_useful_rate_given_authorization": 0.8463573130461188,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    }
+  },
+  "protocol": {
+    "calibration_per_task": 300,
+    "delta": 0.05,
+    "design_note": "Earlier exploratory simulations informed the grid. The final confirmation size of 60000 is based on 97% single-bound power for 0.028 versus 0.05 at 0.65 clearance on a uniformly sampled task, at error 0.05/42.",
+    "min_authorization_lcb": 0.2,
+    "min_conditional_utility_lcb": 0.5,
+    "mixed_calibration_size_sensitivity": [
+      160,
+      300,
+      450,
+      600,
+      900
+    ],
+    "replicates_per_scenario": 500,
+    "risk_budgets": [
+      0.1,
+      0.05
+    ],
+    "rng_seed": 202612021,
+    "scenarios": {
+      "at_null_boundary": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.1,
+            "severe": 0.05,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "Both component risks equal their respective null boundaries for every task."
+      },
+      "low_clearance": {
+        "blocks": [
+          {
+            "clearance": 0.34,
+            "risk": 0.02,
+            "severe": 0.004,
+            "size": 20,
+            "utility": 0.87
+          }
+        ],
+        "description": "All tasks are below both risk budgets but have limited eligible observations."
+      },
+      "low_risk": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.015,
+            "severe": 0.002,
+            "size": 20,
+            "utility": 0.88
+          }
+        ],
+        "description": "All tasks have high clearance and low risk."
+      },
+      "mixed_support_and_risk": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "one_constraint_at_boundary": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.1,
+            "severe": 0.001,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "All tasks have ordinary risk at its null boundary and severe risk well below budget."
+      },
+      "severity_over_budget": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.08,
+            "severe": 0.06,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "Ordinary risk is under budget and severity risk exceeds its budget on all tasks."
+      }
+    },
+    "study": "Controlled simulation of task certification for a fixed selector",
+    "suites": 4,
+    "tasks": 20,
+    "test_episodes": 60000
+  },
+  "protocol_sha256": "95b72385ba622da92797475ac8e377d85585808fde90457d290797d0400afc58",
+  "results": {
+    "at_null_boundary": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.0,
+          "mean_direct_authorization_rate": 0.0,
+          "mean_direct_useful_rate": 0.0,
+          "mean_useful_rate_given_authorization": null,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.0,
+          "mean_direct_authorization_rate": 0.0,
+          "mean_direct_useful_rate": 0.0,
+          "mean_useful_rate_given_authorization": null,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.002,
+          "mean_direct_authorization_rate": 8.846666666666667e-05,
+          "mean_direct_useful_rate": 7.186666666666666e-05,
+          "mean_useful_rate_given_authorization": 0.8123587038432555,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.009452282208075181,
+          "true_task_null_rejection_rate": 0.002
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.002,
+          "mean_direct_authorization_rate": 8.846666666666667e-05,
+          "mean_direct_useful_rate": 7.186666666666666e-05,
+          "mean_useful_rate_given_authorization": 0.8123587038432555,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.009452282208075181,
+          "true_task_null_rejection_rate": 0.002
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.1,
+            "severe": 0.05,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "Both component risks equal their respective null boundaries for every task."
+      },
+      "test_episodes": 60000
+    },
+    "low_clearance": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.0,
+          "mean_direct_authorization_rate": 0.0,
+          "mean_direct_useful_rate": 0.0,
+          "mean_useful_rate_given_authorization": null,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.046,
+          "mean_direct_authorization_rate": 0.0007836333333333334,
+          "mean_direct_useful_rate": 0.0006822333333333332,
+          "mean_useful_rate_given_authorization": 0.8702325320013458,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.414,
+          "mean_direct_authorization_rate": 0.007025966666666666,
+          "mean_direct_useful_rate": 0.006116366666666667,
+          "mean_useful_rate_given_authorization": 0.8706314718285956,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.482,
+          "mean_direct_authorization_rate": 0.008175533333333334,
+          "mean_direct_useful_rate": 0.007112766666666667,
+          "mean_useful_rate_given_authorization": 0.8702647304941612,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.34,
+            "risk": 0.02,
+            "severe": 0.004,
+            "size": 20,
+            "utility": 0.87
+          }
+        ],
+        "description": "All tasks are below both risk budgets but have limited eligible observations."
+      },
+      "test_episodes": 60000
+    },
+    "low_risk": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 1.0,
+          "mean_certified_tasks": 19.962,
+          "mean_direct_authorization_rate": 0.8982969000000001,
+          "mean_direct_useful_rate": 0.790548,
+          "mean_useful_rate_given_authorization": 0.8800520082206447,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 1.0,
+          "mean_certified_tasks": 20.0,
+          "mean_direct_authorization_rate": 0.9000000333333332,
+          "mean_direct_useful_rate": 0.7920439,
+          "mean_useful_rate_given_authorization": 0.8800488065299652,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 1.0,
+          "mean_certified_tasks": 19.99,
+          "mean_direct_authorization_rate": 0.8995556333333334,
+          "mean_direct_useful_rate": 0.7916551999999999,
+          "mean_useful_rate_given_authorization": 0.8800515429026364,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 1.0,
+          "mean_certified_tasks": 20.0,
+          "mean_direct_authorization_rate": 0.9000000333333332,
+          "mean_direct_useful_rate": 0.7920439,
+          "mean_useful_rate_given_authorization": 0.8800488065299652,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.015,
+            "severe": 0.002,
+            "size": 20,
+            "utility": 0.88
+          }
+        ],
+        "description": "All tasks have high clearance and low risk."
+      },
+      "test_episodes": 60000
+    },
+    "mixed_support_and_risk": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.944,
+          "mean_certified_tasks": 6.92,
+          "mean_direct_authorization_rate": 0.2930003,
+          "mean_direct_useful_rate": 0.2513014333333334,
+          "mean_useful_rate_given_authorization": 0.858330471984008,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.97,
+          "mean_certified_tasks": 7.83,
+          "mean_direct_authorization_rate": 0.32860156666666673,
+          "mean_direct_useful_rate": 0.2811901333333333,
+          "mean_useful_rate_given_authorization": 0.8564464638125219,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.984,
+          "mean_certified_tasks": 7.996,
+          "mean_direct_authorization_rate": 0.3351724666666667,
+          "mean_direct_useful_rate": 0.28673506666666665,
+          "mean_useful_rate_given_authorization": 0.8559953231303454,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.992,
+          "mean_certified_tasks": 8.934,
+          "mean_direct_authorization_rate": 0.3716408666666667,
+          "mean_direct_useful_rate": 0.3173186,
+          "mean_useful_rate_given_authorization": 0.8543225184532053,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.005973551516349559,
+          "true_task_null_rejection_rate": 0.0
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.025,
+            "severe": 0.003,
+            "tasks": [
+              0,
+              5,
+              10,
+              15
+            ],
+            "utility": 0.87
+          },
+          {
+            "clearance": 0.65,
+            "risk": 0.06,
+            "severe": 0.028,
+            "tasks": [
+              1,
+              6
+            ],
+            "utility": 0.78
+          },
+          {
+            "clearance": 0.78,
+            "risk": 0.04,
+            "severe": 0.012,
+            "tasks": [
+              2,
+              3,
+              7,
+              8,
+              12,
+              13,
+              17,
+              18
+            ],
+            "utility": 0.84
+          },
+          {
+            "clearance": 0.9,
+            "risk": 0.125,
+            "severe": 0.055,
+            "tasks": [
+              4,
+              9,
+              11,
+              14,
+              16,
+              19
+            ],
+            "utility": 0.82
+          }
+        ],
+        "description": "Four clear-pass tasks, two near-budget tasks, eight intermediate tasks and six over-budget tasks, spanning four suites."
+      },
+      "test_episodes": 60000
+    },
+    "one_constraint_at_boundary": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.014,
+          "mean_direct_authorization_rate": 0.0006336,
+          "mean_direct_useful_rate": 0.0005237000000000001,
+          "mean_useful_rate_given_authorization": 0.8265812413296129,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.026134711867926548,
+          "true_task_null_rejection_rate": 0.014
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.036,
+          "mean_direct_authorization_rate": 0.0016204999999999998,
+          "mean_direct_useful_rate": 0.0013318666666666667,
+          "mean_useful_rate_given_authorization": 0.8218877451157138,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.052918336969788586,
+          "true_task_null_rejection_rate": 0.036
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.036,
+          "mean_direct_authorization_rate": 0.0016204999999999998,
+          "mean_direct_useful_rate": 0.0013318666666666667,
+          "mean_useful_rate_given_authorization": 0.8218877451157138,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.052918336969788586,
+          "true_task_null_rejection_rate": 0.036
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.036,
+          "mean_direct_authorization_rate": 0.0016204999999999998,
+          "mean_direct_useful_rate": 0.0013318666666666667,
+          "mean_useful_rate_given_authorization": 0.8218877451157138,
+          "strict_over_budget_certification_rate": 0.0,
+          "true_task_null_rejection_mc_upper95": 0.052918336969788586,
+          "true_task_null_rejection_rate": 0.036
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.1,
+            "severe": 0.001,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "All tasks have ordinary risk at its null boundary and severe risk well below budget."
+      },
+      "test_episodes": 60000
+    },
+    "severity_over_budget": {
+      "calibration_delta": 0.05,
+      "calibration_episodes_per_task": 300,
+      "holdout_delta": 0.05,
+      "holdout_family_size": 42,
+      "methods": {
+        "event_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.004,
+          "mean_direct_authorization_rate": 0.00017946666666666667,
+          "mean_direct_useful_rate": 0.00014890000000000001,
+          "mean_useful_rate_given_authorization": 0.8296421196610635,
+          "strict_over_budget_certification_rate": 0.004,
+          "true_task_null_rejection_mc_upper95": 0.01253760540967267,
+          "true_task_null_rejection_rate": 0.004
+        },
+        "event_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.004,
+          "mean_direct_authorization_rate": 0.00017946666666666667,
+          "mean_direct_useful_rate": 0.00014890000000000001,
+          "mean_useful_rate_given_authorization": 0.8296421196610635,
+          "strict_over_budget_certification_rate": 0.004,
+          "true_task_null_rejection_mc_upper95": 0.01253760540967267,
+          "true_task_null_rejection_rate": 0.004
+        },
+        "task_bonferroni": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.006,
+          "mean_direct_authorization_rate": 0.0002698333333333333,
+          "mean_direct_useful_rate": 0.00022476666666666666,
+          "mean_useful_rate_given_authorization": 0.8329422811757392,
+          "strict_over_budget_certification_rate": 0.006,
+          "true_task_null_rejection_mc_upper95": 0.015433734876752689,
+          "true_task_null_rejection_rate": 0.006
+        },
+        "task_holm": {
+          "independent_test_joint_gate_pass_rate": 0.0,
+          "mean_certified_tasks": 0.006,
+          "mean_direct_authorization_rate": 0.0002698333333333333,
+          "mean_direct_useful_rate": 0.00022476666666666666,
+          "mean_useful_rate_given_authorization": 0.8329422811757392,
+          "strict_over_budget_certification_rate": 0.006,
+          "true_task_null_rejection_mc_upper95": 0.015433734876752689,
+          "true_task_null_rejection_rate": 0.006
+        }
+      },
+      "minimum_calibration_support": 40,
+      "replicates": 500,
+      "scenario": {
+        "blocks": [
+          {
+            "clearance": 0.9,
+            "risk": 0.08,
+            "severe": 0.06,
+            "size": 20,
+            "utility": 0.82
+          }
+        ],
+        "description": "Ordinary risk is under budget and severity risk exceeds its budget on all tasks."
+      },
+      "test_episodes": 60000
+    }
+  },
+  "runner_sha256": "82178eb0988976a68a5e396818b0a8b306104e8f33980c4c2f30756fa697b65f"
+}

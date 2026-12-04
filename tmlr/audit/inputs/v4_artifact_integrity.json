@@ -1,0 +1,48 @@
+{
+  "all_checks_pass": true,
+  "artifact_sha256": {
+    "calibration.json": "cfe94af8a2fa264575b7983788e9ccee6994b0f6e9d7074c148b10094fcd1e28",
+    "candidate_outcomes.csv": "6b025c459e74c348c7514bf1da28dc8df47714d8ff8cf3ecd85e959c04de1457",
+    "correlated_replacement_decomposition.csv": "7df72c3afe29227a551748bf0ed2d3384e482db56b01fd0e2bc96f8fdd84ed29",
+    "decisions.csv": "58cff6a53bad4e2fddd6c53e2859421313665299cde2edcd9acb654885616268",
+    "metadata.json": "38e3503d9756d7dd2b0efc7c5875fa7ccda7e5f6044531372bae6260a4bda309",
+    "metrics.csv": "daf4c56fb2fd9b030d34b309c700e04cdfa3eba672d962247e7039ff5f7d5e35",
+    "task_certificates.csv": "459cd072234970002fe8da153ba81b4cdec0123ad970d88ece67980e76b57b54"
+  },
+  "audit_scope": "read-only audit after the frozen v4 one-time test",
+  "checks": {
+    "candidate_rows_exact": true,
+    "certified_tasks_locked": true,
+    "decision_rows_exact": true,
+    "eight_rows_per_episode": true,
+    "eight_unique_plans_per_episode": true,
+    "episodes_exact": true,
+    "generator_hash_matches": true,
+    "hidden_outcomes_used_once": true,
+    "login_popup_routes_review": true,
+    "no_duplicate_candidate_ids": true,
+    "no_live_api_required": true,
+    "protocol_hash_matches": true,
+    "registered_k_values": true,
+    "registered_methods": true,
+    "replacement_identity_telescopes": true,
+    "split_local_improves_full_family_coverage": true,
+    "split_local_k8_counts": true,
+    "split_local_k8_risk": true,
+    "splits_exact": true,
+    "tasks_exact": true
+  },
+  "claim_boundary": {
+    "candidates": "deterministic multi-planner action plans",
+    "contribution": "fresh split-local certification with structurally registered high-impact tasks",
+    "environment": "resettable MiniWoB browser-action benchmark",
+    "not_claimed": [
+      "independent LLM agents",
+      "multi-model foundation-model comparison",
+      "second-environment external validity",
+      "WebArena or AgentDojo performance",
+      "production browser safety",
+      "observed real-world privacy or financial loss"
+    ]
+  }
+}

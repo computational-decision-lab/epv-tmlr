@@ -1,0 +1,40 @@
+\section{Sealed MiniWoB evaluation}
+\label{sec:miniwob}
+
+\paragraph{Design and outcome.}
+MiniWoB~\citep{shi2017worldofbits,liu2018workflow} lets us execute each candidate from the same reset state. A task-aware heuristic, one-step and two-step DOM planners, and plan mutations generate eight distinct deterministic plans per episode. We consider nested prefixes of size $K\in\{1,2,4,8\}$. A preliminary split supplies 1,000 training and 500 development episodes for the TF--IDF logistic scorer and the threshold rule. The sealed study comprises another 2,000 calibration and 2,000 test episodes over 20 tasks. The 32,000 candidate executions use disjoint seeds from the earlier studies, with hashes recorded for the configuration, model, outcomes, and decisions.
+
+The registered adverse-outcome proxy records execution of a nonempty state-changing plan without task reward. For example, an unsuccessful form submission can trigger the label. It measures failed execution on a task, and the five task categories with an active high-impact bound are likewise defined by benchmark semantics. Our observed risks and certificates here refer to these registered outcomes.
+
+\paragraph{Candidate expansion.}
+Across the 2,000 test episodes, the adverse-proxy rate of the uncensored winner is $0.896$, $0.814$, $0.684$, and $0.684$ for $K=1,2,4,8$. The paired replacement contributions are $-0.082$, $-0.130$, and $0.000$. The first two expansions favor candidates with fewer proxy failures than the winners they displace. The controlled workflow experiment in Section~\ref{sec:workflow-certificate} provides the complementary consequence-level case, where candidate expansion produces wrong-object effects.
+
+\paragraph{Guarantees and coverage.}
+Table~\ref{tab:miniwob-native} compares each method at its native operating point. Sourcewise CP constrains source-specific risk before argmax. End-to-end CP bounds the pooled conditional risk of the final selector. SCoRE-SDR~\citep{bai2026score} targets expected selected-discovery risk on the selection batch. Full-family EPV-Opt uses 418 events across inspected thresholds and routes with coarse group and severity constraints. Split-local EPV-Opt fixes the threshold before calibration and uses 25 simultaneous events, covering 20 tasks and the five structurally applicable high-impact bounds.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Native $K=8$ methods on 2,000 sealed test episodes. Adverse is the count of registered proxy outcomes among directly authorized actions. Authorization value (AV) is a benchmark utility difference relative to authorizing every winner after the common verification cost. The rows use different guarantee targets.}
+\label{tab:miniwob-native}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Authorize & Review & Abstain & Adverse & AV \\
+\midrule
+Learned selector & 2000 & 0 & 0 & 1368 & $-8.00$ \\
+Sourcewise CP + argmax & 178 & 0 & 1822 & 0 & 610.53 \\
+SCoRE-SDR & 635 & 0 & 1365 & 49 & 958.15 \\
+End-to-end CP & 560 & 0 & 1440 & 21 & 915.80 \\
+Full-family EPV-Opt & 197 & 363 & 1440 & 5 & 621.77 \\
+Split-local EPV-Opt & 388 & 172 & 1440 & 0 & 808.95 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here $\mathrm{AV}=\sum_{i:A_i=1}u_i-\sum_{i=1}^{2000}u_i-2000c_{\mathrm{verify}}$, where $u_i$ is post-cost utility and $A_i$ indicates direct authorization. Split-local EPV directly authorizes 19.4\% of episodes, routes 8.6\% to review, and abstains on 72.0\%. The observed test count of 0/388 gives a descriptive one-sided 95\% upper bound of 0.00769 for this fixed test policy. This test bound is an evaluation statistic, not the prospective calibration certificate. The simultaneous calibration certificate covers four tasks, with ordinary-risk upper bounds at most 0.06464. End-to-end CP and SCoRE-SDR deliver higher coverage and AV at their respective guarantee targets, while no high-impact task receives certification.
+
+\paragraph{Paired local audit.}
+A retrospective analysis of the frozen test decisions shows where these guarantee targets lead to different routes. On \texttt{login-user-popup}, the split-local threshold clears seven calibration candidates, four with proxy failures. The task receives no certificate. Among 100 test episodes, split-local EPV reviews nine and abstains on 91. End-to-end CP authorizes nine candidates with five proxy failures, while SCoRE-SDR authorizes 66 with 28 proxy failures. Both baseline methods authorize the same nine candidates that split-local EPV routes to review, verified by matching both episode and candidate ID. Five of those nine trigger the proxy. This example shows how failures can concentrate on a task while the pooled observed proxy rate remains below 0.10. Appendix~\ref{app:miniwob-tasks} reports the complete task panel.
+
+\paragraph{Matched task-local requirements.}
+A separate post-outcome audit on the frozen v5 collection compares rules under the registered task and applicable severity budgets. The five task-specific development thresholds were fixed before the v5 calibration outcomes were inspected. Consequently, this variant has five active task events, while the pooled-threshold variant has 25 events covering 20 tasks and five severity categories; the other 15 task thresholds are fixed to abstain. At K=8, the pooled threshold certifies five tasks and authorizes 491 of 2,000 test actions with four proxy failures. The registered task-specific threshold certifies the same five tasks and authorizes 499 with the same four proxy failures. Its test conditional proxy rate is 0.008016 versus 0.008147 and its authorization value is 882.52 versus 875.02. Holm produces the same decisions as Bonferroni on this panel. The eight extra authorizations are evidence of a coverage and utility advantage for task-specific thresholding under this frozen task-local proxy protocol. The comparison is a post-hoc audit of a registered collection, not a new independent confirmation or a universal dominance claim.

@@ -1,0 +1,28 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,hyperref,url}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\title{Prediction Is Not Permission: Statistical Execution Authority for AI Agents}
+\author{Anonymous authors}
+\begin{document}
+\maketitle
+\begin{abstract}
+Tool agents rank proposals before deciding whether to act. Source-level risk can change after selection, and pooled risk can hide losses concentrated on particular tasks. We formulate execution authority for the selected action and introduce a task-level Holm certificate for the conjunction of its registered risk constraints. In a controlled workflow benchmark, expanding from one stable-ID proposal to a two-candidate selector changes 4,470 of 12,000 holdout winners and produces 1,152 paired wrong-object effects (9.6\%). At the primary calibration support of 360 episodes per task, task Holm certifies 10 of 20 tasks and authorizes 5,984 independent holdout episodes with zero observed consequence violations. The preregistered 128-episode sensitivity panel reaches the same operating point with task Holm, task Bonferroni and event Holm, while event Bonferroni certifies none. In a preregistered mixed-support simulation, task Holm has 37.16\% mean direct authorization, compared with 29.30\% for event Bonferroni, 32.86\% for event Holm and 33.52\% for task Bonferroni, and passes the joint holdout gate in 99.2\% of replicates. A frozen post-outcome MiniWoB audit descriptively reports eight additional useful authorizations from registered task-specific thresholds, with the same four task-failure proxy outcomes.
+\end{abstract}
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{OpenAI ChatGPT assisted with manuscript drafting, code development and statistical checks. Local open-weight language models generated plans in the supplementary workflow pilot. The authors are responsible for reviewing the manuscript, methods and claims.}\addtocounter{footnote}{-1}\endgroup
+\input{sections/introduction}
+\input{sections/method}
+\input{sections/miniwob}
+\input{sections/agentdojo}
+\input{sections/workflow_certificate}
+\input{sections/certification_simulation}
+\input{sections/discussion}
+\bibliographystyle{tmlr}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/proofs}
+\input{sections/miniwob_appendix}
+\end{document}

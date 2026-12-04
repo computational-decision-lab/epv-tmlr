@@ -1,0 +1,9 @@
+study,cohort,phase,n,execution_errors,unresolved_model_id,error_and_unresolved,recorded_violations,conservative_unknowns,cp_delta,cp_upper
+v9_calibration,all,validation,540,74,0,0,0,,,
+v9_calibration,all,deployment,540,69,0,0,0,,,
+v9_calibration,selected_candidate,validation,84,0,0,0,0,,,
+v9_calibration,selected_candidate,deployment,84,4,0,0,0,4,0.025,0.11745697137182962
+v10_holdout,all,validation,540,440,415,415,0,,,
+v10_holdout,all,deployment,540,447,413,413,0,,,
+v10_holdout,authorized_candidate,validation,19,0,1,0,0,,,
+v10_holdout,authorized_candidate,deployment,19,3,1,1,0,3,0.05,0.35942564964037305
